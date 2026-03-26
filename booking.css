@@ -1,0 +1,551 @@
+/* Booking Page Specific Styles */
+
+/* Hero Section */
+.booking-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/booking-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    margin-top: 70px;
+    position: relative;
+}
+
+.booking-hero .hero-content {
+    z-index: 2;
+    max-width: 800px;
+    padding: 2rem;
+}
+
+.booking-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    animation: fadeInUp 0.8s ease;
+}
+
+.booking-hero p {
+    font-size: 1.2rem;
+    animation: fadeInUp 0.8s ease 0.2s both;
+}
+
+/* Booking Container */
+.booking-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+/* Booking Grid */
+.booking-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+/* Booking Form Section */
+.booking-form-section,
+.booking-summary {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.booking-form-section:hover,
+.booking-summary:hover {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.booking-form-section h2,
+.booking-summary h2 {
+    color: #2c5f2d;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    border-left: 4px solid #d4a373;
+    padding-left: 1rem;
+}
+
+/* Form Styles */
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #2c2a29;
+    font-size: 0.95rem;
+}
+
+.form-group label i {
+    color: #d4a373;
+    margin-right: 0.5rem;
+    width: 20px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px 15px;
+    border: 2px solid #e5e5e5;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #fefaf5;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #d4a373;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(212, 163, 115, 0.1);
+}
+
+/* Traveler Inputs */
+.traveler-inputs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 1rem;
+}
+
+.traveler-inputs div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.traveler-inputs label {
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.traveler-count {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e5e5e5;
+    border-radius: 8px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.traveler-inputs small {
+    font-size: 0.7rem;
+    color: #666;
+}
+
+/* Checkbox Group */
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.8rem;
+    max-height: 250px;
+    overflow-y: auto;
+    padding: 1rem;
+    border: 2px solid #e5e5e5;
+    border-radius: 10px;
+    background: #fefaf5;
+}
+
+.checkbox-group::-webkit-scrollbar {
+    width: 8px;
+}
+
+.checkbox-group::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
+.checkbox-group::-webkit-scrollbar-thumb {
+    background: #d4a373;
+    border-radius: 4px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: normal;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.checkbox-group label:hover {
+    background: #f5f0e8;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #d4a373;
+}
+
+/* Hidden Class */
+.hidden {
+    display: none;
+}
+
+/* Submit Button */
+.submit-booking-btn {
+    background: linear-gradient(135deg, #d4a373 0%, #b5835a 100%);
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.submit-booking-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(212, 163, 115, 0.3);
+}
+
+.submit-booking-btn:active {
+    transform: translateY(0);
+}
+
+/* Booking Summary */
+.booking-summary {
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+}
+
+.summary-placeholder {
+    color: #999;
+    text-align: center;
+    padding: 2rem;
+    background: #fefaf5;
+    border-radius: 10px;
+}
+
+.summary-details {
+    background: #fefaf5;
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.summary-details p {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.summary-details strong {
+    color: #2c5f2d;
+}
+
+/* Price Breakdown */
+.price-breakdown {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 2px dashed #e5e5e5;
+}
+
+.price-breakdown h3 {
+    color: #2c5f2d;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.breakdown-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.breakdown-item:last-child {
+    border-bottom: none;
+}
+
+.total-price {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 2px solid #d4a373;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.total-price span {
+    color: #d4a373;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* Hotels, Restaurants, Foods Sections */
+.booking-hotels,
+.booking-restaurants,
+.booking-foods {
+    padding: 4rem 0;
+    margin-top: 2rem;
+}
+
+.booking-hotels h2,
+.booking-restaurants h2,
+.booking-foods h2 {
+    color: #2c5f2d;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+.booking-hotels h2:after,
+.booking-restaurants h2:after,
+.booking-foods h2:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #d4a373, #b5835a);
+    border-radius: 2px;
+}
+
+.booking-hotels {
+    background: #f5f0e8;
+    border-radius: 30px;
+    margin-bottom: 2rem;
+    padding: 4rem 2rem;
+}
+
+/* Grid Layouts */
+.hotels-grid,
+.restaurants-grid,
+.foods-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Cards */
+.hotel-card,
+.restaurant-card,
+.food-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.hotel-card:hover,
+.restaurant-card:hover,
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.hotel-image,
+.restaurant-image,
+.food-image {
+    height: 220px;
+    overflow: hidden;
+    position: relative;
+}
+
+.hotel-image img,
+.restaurant-image img,
+.food-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.hotel-card:hover .hotel-image img,
+.restaurant-card:hover .restaurant-image img,
+.food-card:hover .food-image img {
+    transform: scale(1.05);
+}
+
+/* Card Info */
+.hotel-info,
+.restaurant-info,
+.food-info {
+    padding: 1.5rem;
+}
+
+.hotel-info h3,
+.restaurant-info h3,
+.food-info h3 {
+    color: #2c5f2d;
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.hotel-price,
+.restaurant-cuisine,
+.food-price {
+    color: #d4a373;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+}
+
+.hotel-rating {
+    color: #ffc107;
+    margin: 0.5rem 0;
+}
+
+.hotel-rating i {
+    margin-right: 2px;
+}
+
+.hotel-features,
+.restaurant-price,
+.food-desc {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-top: 0.5rem;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .booking-summary {
+        position: static;
+    }
+    
+    .booking-hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .booking-hero p {
+        font-size: 1rem;
+    }
+    
+    .booking-container {
+        padding: 2rem 1.5rem;
+    }
+    
+    .booking-form-section h2,
+    .booking-summary h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .traveler-inputs {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .checkbox-group {
+        grid-template-columns: 1fr;
+        max-height: 300px;
+    }
+    
+    .hotels-grid,
+    .restaurants-grid,
+    .foods-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .booking-hero {
+        height: 40vh;
+    }
+    
+    .booking-hero h1 {
+        font-size: 2rem;
+    }
+    
+    .submit-booking-btn {
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .traveler-inputs {
+        grid-template-columns: 1fr;
+    }
+    
+    .booking-form-section,
+    .booking-summary {
+        padding: 1.5rem;
+    }
+    
+    .booking-hotels h2,
+    .booking-restaurants h2,
+    .booking-foods h2 {
+        font-size: 1.5rem;
+    }
+    
+    .hotel-image,
+    .restaurant-image,
+    .food-image {
+        height: 180px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .booking-hero,
+    .submit-booking-btn,
+    .booking-hotels,
+    .booking-restaurants,
+    .booking-foods,
+    footer {
+        display: none;
+    }
+    
+    .booking-summary {
+        position: static;
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip | Bukidnon Round Trip</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="booking.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-mountain"></i>
+                <span>Bukidnon<span class="highlight">RoundTrip</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#places">Places</a></li>
+                <li><a href="index.html#hotels">Hotels</a></li>
+                <li><a href="index.html#restaurants">Restaurants</a></li>
+                <li><a href="index.html#foods">Foods</a></li>
+                <li><a href="index.html#history">History</a></li>
+                <li><a href="index.html#expect">Expect</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="booking.html" class="book-now-btn active">Book Now</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Booking Hero -->
+    <section class="booking-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Book Your Bukidnon Adventure</h1>
+            <p>Choose your preferred places, packages, and let us handle the rest!</p>
+        </div>
+    </section>
+
+    <!-- Main Booking Section -->
+    <div class="booking-container">
+        <div class="booking-grid">
+            <!-- Booking Form -->
+            <div class="booking-form-section">
+                <h2><i class="fas fa-calendar-alt"></i> Trip Booking Form</h2>
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> Full Name *</label>
+                        <input type="text" id="fullName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-envelope"></i> Email Address *</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-phone"></i> Phone Number *</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-calendar-day"></i> Travel Date *</label>
+                        <input type="date" id="travelDate" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-map-marker-alt"></i> Select Booking Type *</label>
+                        <select id="bookingType" required>
+                            <option value="">Select an option</option>
+                            <option value="places">Choose Specific Places (Pay per place)</option>
+                            <option value="package">Round Trip Package (All 6 Places)</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Specific Places Selection (hidden by default) -->
+                    <div id="placesSelection" class="hidden">
+                        <label><i class="fas fa-mountain"></i> Select Places to Visit *</label>
+                        <div class="checkbox-group" id="placesCheckboxes">
+                            <!-- Places will be loaded here -->
+                        </div>
+                    </div>
+                    
+                    <!-- Package Selection (hidden by default) -->
+                    <div id="packageSelection" class="hidden">
+                        <label><i class="fas fa-gift"></i> Select Package *</label>
+                        <select id="packageType">
+                            <option value="standard">Standard Round Trip - ₱3,999</option>
+                            <option value="deluxe">Deluxe Round Trip w/ Meals - ₱5,499</option>
+                            <option value="premium">Premium Round Trip w/ Hotel - ₱7,999</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-users"></i> Number of Travelers</label>
+                        <div class="traveler-inputs">
+                            <div>
+                                <label>Adults (18-59 yrs)</label>
+                                <input type="number" id="adults" min="0" value="1" class="traveler-count">
+                                <small>Regular Price</small>
+                            </div>
+                            <div>
+                                <label>Seniors (60+ yrs)</label>
+                                <input type="number" id="seniors" min="0" value="0" class="traveler-count">
+                                <small>20% Discount</small>
+                            </div>
+                            <div>
+                                <label>Children (3-12 yrs)</label>
+                                <input type="number" id="children" min="0" value="0" class="traveler-count">
+                                <small>50% Discount</small>
+                            </div>
+                            <div>
+                                <label>Infants (0-2 yrs)</label>
+                                <input type="number" id="infants" min="0" value="0" class="traveler-count">
+                                <small>Free</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-sticky-note"></i> Special Requests</label>
+                        <textarea id="specialRequests" rows="3" placeholder="Dietary restrictions, accessibility needs, etc."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-booking-btn">Calculate & Book Now <i class="fas fa-arrow-right"></i></button>
+                </form>
+            </div>
+            
+            <!-- Booking Summary -->
+            <div class="booking-summary">
+                <h2><i class="fas fa-receipt"></i> Booking Summary</h2>
+                <div id="summaryContent">
+                    <p class="summary-placeholder">Fill out the form to see your booking summary</p>
+                </div>
+                <div id="priceBreakdown" class="price-breakdown hidden">
+                    <h3>Price Breakdown</h3>
+                    <div id="breakdownDetails"></div>
+                    <div class="total-price">
+                        <strong>Total Amount:</strong>
+                        <span id="totalAmount">₱0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Hotels Section in Booking Page -->
+        <section class="booking-hotels">
+            <h2><i class="fas fa-hotel"></i> 6 Best Hotels in Bukidnon</h2>
+            <div class="hotels-grid" id="bookingHotelsGrid"></div>
+        </section>
+        
+        <!-- Restaurants Section in Booking Page -->
+        <section class="booking-restaurants">
+            <h2><i class="fas fa-utensils"></i> 6 Best Restaurants in Bukidnon</h2>
+            <div class="restaurants-grid" id="bookingRestaurantsGrid"></div>
+        </section>
+        
+        <!-- What to Expect Foods Section -->
+        <section class="booking-foods">
+            <h2><i class="fas fa-apple-alt"></i> Must-Try Local Foods</h2>
+            <div class="foods-grid" id="bookingFoodsGrid"></div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2025 Bukidnon Round Trip | Explore the Heart of Mindanao</p>
+        </div>
+    </footer>
+    
+    <script src="booking.js"></script>
+</body>
+</html>

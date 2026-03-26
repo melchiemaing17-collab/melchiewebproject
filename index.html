@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Bukidnon Round Trip | Highland Tours</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-mountain"></i>
+                <span>Bukidnon<span class="highlight">RoundTrip</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#places">Places</a></li>
+                <li><a href="#history">History</a></li>
+                <li><a href="#expect">Expect</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="booking.html" class="book-now-btn">Book Now</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Home) -->
+<section id="home" class="hero">
+    <!-- Video Background -->
+    <div class="hero-video-background">
+        <video autoplay muted loop playsinline id="heroVideo">
+            <source src="LOVE Bukidnon.mp4" type="video/mp4">
+            <!-- Fallback image if video doesn't load -->
+            <img src="images/bukidnon-hero-fallback.jpg" alt="Bukidnon Landscape">
+        </video>
+        <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+        <h1>Discover the Highlands</h1>
+        <h2>Bukidnon Round Trip Adventure</h2>
+        <p>Experience 6 breathtaking destinations, rich culture, and cool mountain breeze.</p>
+        <a href="#places" class="cta-btn">Explore Places <i class="fas fa-arrow-down"></i></a>
+    </div>
+</section>
+
+    <!-- 6 Places Showcase -->
+    <section id="places" class="places-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>6 Must-Visit Places in Bukidnon</h2>
+                <p>From pine forests to scenic ridges — each spot offers a unique experience</p>
+            </div>
+            <div class="places-grid" id="placesGrid">
+            </div>
+        </div>
+    </section>
+    <!-- History of Bukidnon -->
+    <section id="history" class="history-section">
+        <div class="container">
+            <div class="history-wrapper">
+                <div class="history-image">
+                    <img src="images/bukidnon-history.jpg" alt="Bukidnon cultural heritage" onerror="this.src='https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=600&h=400&fit=crop'">
+                </div>
+                <div class="history-content">
+                    <h2>📜 History of Bukidnon</h2>
+                    <p>Bukidnon, known as the "Food Basket of Mindanao," is a province rich in indigenous culture and natural wonders. The name "Bukidnon" means "mountain dweller," derived from the Visayan word "bukid" (mountain). Home to the seven indigenous groups — Bukidnon, Higaonon, Talaandig, Manobo, Matigsalug, Tigwahanon, and Umayamnon — the province preserves centuries-old traditions, epic chants, and sacred rituals.</p>
+                    <p>During the Spanish colonial era, the area remained largely uncolonized due to rugged terrain. American period introduced pineapple and cattle plantations, shaping its agricultural prominence. Today, Bukidnon stands as a blend of ancestral domains, vast plantations, and eco-tourism destinations that reflect both heritage and progress.</p>
+                    <div class="history-fact">
+                        <i class="fas fa-leaf"></i>
+                        <span>Home to the Pulangi River, Mount Kitanglad Range Natural Park, and the famous Kaamulan Festival — an ethnic celebration of indigenous cultures.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What to Expect Section -->
+    <section id="expect" class="expect-section">
+        <div class="container">
+            <h2>✨ What to Expect on Your Round Trip</h2>
+            <div class="expect-grid">
+                <div class="expect-card">
+                    <i class="fas fa-temperature-low"></i>
+                    <h3>Cool Climate</h3>
+                    <p>Average 16-24°C — refreshing mountain air perfect for escapes.</p>
+                </div>
+                <div class="expect-card">
+                    <i class="fas fa-hiking"></i>
+                    <h3>Scenic Trails</h3>
+                    <p>From rolling hills to pine forests, trekking & photo spots at every turn.</p>
+                </div>
+                <div class="expect-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Local Delicacies</h3>
+                    <p>Try Binaki, Pineapple products, and fresh coffee.</p>
+                </div>
+                <div class="expect-card">
+                    <i class="fas fa-camera-retro"></i>
+                    <h3>Insta-worthy Views</h3>
+                    <p>Sunrise at Communal Ranch, sea of clouds, and majestic landscapes.</p>
+                </div>
+                <div class="expect-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Warm Hospitality</h3>
+                    <p>Indigenous culture and friendly locals make your stay memorable.</p>
+                </div>
+                <div class="expect-card">
+                    <i class="fas fa-road"></i>
+                    <h3>Round Trip Convenience</h3>
+                    <p>Organized transfers, guides, and seamless itinerary — stress-free travel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2><i class="fas fa-envelope"></i> Contact Us</h2>
+                    <p>Have questions or need a customized round trip? Reach out!</p>
+                    <ul>
+                        <li><i class="fas fa-phone-alt"></i> +63 912 345 6789</li>
+                        <li><i class="fas fa-envelope"></i> hello@bukidnonroundtrip.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Malaybalay City, Bukidnon, Philippines</li>
+                    </ul>
+                    <div class="socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <textarea rows="4" placeholder="Tell us your travel plans..."></textarea>
+                    <button type="submit">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbotWidget" class="chatbot-widget">
+        <div class="chatbot-header" id="chatbotHeader">
+            <div class="chatbot-title">
+                <i class="fas fa-robot"></i>
+                <span>Bukidnon Travel Assistant</span>
+            </div>
+            <button id="toggleChat" class="toggle-chat">
+                <i class="fas fa-chevron-down"></i>
+            </button>
+        </div>
+        <div class="chatbot-body" id="chatbotBody">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot">
+                    <div class="message-content">
+                        👋 Hi there! I'm your Bukidnon travel assistant. Ask me about:
+                        <ul>
+                            <li>📍 Place prices & details</li>
+                            <li>📅 Best time to visit</li>
+                            <li>🚗 Round trip packages</li>
+                            <li>🏔️ Local culture</li>
+                        </ul>
+                        How can I help you today?
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Ask me about Bukidnon tours..." autocomplete="off">
+                <button id="sendChat">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Bukidnon Round Trip | Explore the Heart of Mindanao</p>
+        </div>
+    </footer>
+
+    <script>
+       const placesData = [
+    {
+        name: "Communal Ranch (Camp Philips)",
+        description: "Vast pineapple plantation with scenic rolling hills, pine trees, and horseback riding adventures.",
+        price: "₱50",
+        image: "campsite-194-communal-ranch-5299372021796fc85da192caa604e9cc.jpg",
+        features: ["Horseback Riding", "Pine Forest", "Picnic Areas"]
+    },
+    {
+        name: "Dahilayan Adventure Park",
+        description: "Home to Asia's longest dual zipline, forest roller coaster, and thrilling outdoor activities.",
+        price: "₱850",
+        image: "Dahilayan Adventure Park.webp",
+        features: ["Zipline", "Forest Roller Coaster", "ATV Rides"]
+    },
+    {
+        name: "Mount Kitanglad Range Natural Park",
+        description: "Protected ancestral domain featuring majestic peaks, diverse wildlife, and trekking trails.",
+        price: "₱200",
+        image: "unnamed.jpg",
+        features: ["Mountain Trekking", "Bird Watching", "Indigenous Culture"]
+    },
+    {
+        name: "Pineapple Plantation (Camp Philips)",
+        description: "Iconic Del Monte pineapple fields with photo-worthy landscapes and fresh fruit treats.",
+        price: "₱30",
+        image: "Del-Monte-Plantation-Bukidnon-Aerial-View-Project-LUPAD.jpeg",
+        features: ["Pineapple Tasting", "Photo Spots", "Souvenir Shop"]
+    },
+    {
+        name: "Cawayan Falls",
+        description: "Tiered waterfalls with crystal clear waters, perfect for swimming and nature retreat.",
+        price: "₱40",
+        image: "Real-01.webp",
+        features: ["Swimming", "Nature Trails", "Picnic Spots"]
+    },
+    {
+        name: "Musuan Peak (Mount Musuan)",
+        description: "Dormant volcano with panoramic views of Bukidnon's landscapes and sunrise spots.",
+        price: "₱20",
+        image: "musuanprofile3.jpeg",
+        features: ["Hiking", "Sunrise Viewing", "Volcanic Features"]
+    }
+];
+
+        // Render places
+        function renderPlaces() {
+            const placesGrid = document.getElementById('placesGrid');
+            if (!placesGrid) return;
+            
+            placesGrid.innerHTML = placesData.map(place => `
+                <div class="place-card">
+                    <div class="place-image">
+                        <img src="${place.image}" alt="${place.name}" onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=250&fit=crop'">
+                    </div>
+                    <div class="place-info">
+                        <h3>${place.name}</h3>
+                        <p class="place-desc">${place.description}</p>
+                        <div class="place-price">💰 Entry: ${place.price}</div>
+                        <div class="place-features">
+                            ${place.features.map(f => `<span class="feature">${f}</span>`).join('')}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Chatbot responses
+        function getBotResponse(userMessage) {
+            const msg = userMessage.toLowerCase();
+            
+            if (msg.includes('price') || msg.includes('entrance') || msg.includes('fee')) {
+                return "🎟️ Entrance fees vary per place:\n• Communal Ranch: ₱50\n• Dahilayan: ₱850 (activities)\n• Mt. Kitanglad: ₱200\n• Pineapple Plantation: ₱30\n• Cawayan Falls: ₱40\n• Musuan Peak: ₱20\nRound trip packages start at ₱3,999!";
+            }
+            
+            if (msg.includes('best time') || msg.includes('season')) {
+                return "📅 Best time to visit Bukidnon is during dry season (November to May). The Kaamulan Festival (February-March) offers vibrant cultural experiences!";
+            }
+            
+            if (msg.includes('package') || msg.includes('round trip')) {
+                return "🚐 Our round trip packages include:\n• 6 Places Day Tour: ₱3,999\n• 3-Day Extended Tour: ₱4,500\n• Private Group (up to 6 pax): ₱6,200\nIncludes transfers, guide, and itinerary!";
+            }
+            
+            if (msg.includes('culture') || msg.includes('indigenous')) {
+                return "🏺 Bukidnon is home to 7 indigenous groups. Experience their culture through the Kaamulan Festival, traditional dances, and visits to tribal communities.";
+            }
+            
+            if (msg.includes('food') || msg.includes('eat')) {
+                return "🍴 Must-try: Binaki (steamed corn cake), Pineapple products, fresh coffee, and Inasal na Manok!";
+            }
+            
+            return "🌄 I can help you with place prices, best travel season, tour packages, local culture, or food recommendations. What would you like to know about Bukidnon?";
+        }
+
+        // Chatbot functionality
+        let chatOpen = true;
+
+        function initChatbot() {
+            const chatbotBody = document.getElementById('chatbotBody');
+            const toggleBtn = document.getElementById('toggleChat');
+            const sendBtn = document.getElementById('sendChat');
+            const chatInput = document.getElementById('chatInput');
+            const chatMessages = document.getElementById('chatMessages');
+            
+            if (!toggleBtn || !sendBtn) return;
+            
+            toggleBtn.addEventListener('click', () => {
+                chatOpen = !chatOpen;
+                chatbotBody.style.display = chatOpen ? 'flex' : 'none';
+                toggleBtn.innerHTML = chatOpen ? '<i class="fas fa-chevron-down"></i>' : '<i class="fas fa-chevron-up"></i>';
+            });
+            
+            function addMessage(text, isUser) {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `message ${isUser ? 'user' : 'bot'}`;
+                messageDiv.innerHTML = `<div class="message-content">${text.replace(/\n/g, '<br>')}</div>`;
+                chatMessages.appendChild(messageDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+            
+            function handleSend() {
+                const message = chatInput.value.trim();
+                if (!message) return;
+                
+                addMessage(message, true);
+                chatInput.value = '';
+                
+                setTimeout(() => {
+                    const response = getBotResponse(message);
+                    addMessage(response, false);
+                }, 300);
+            }
+            
+            sendBtn.addEventListener('click', handleSend);
+            chatInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') handleSend();
+            });
+        }
+
+        // Mobile menu toggle
+        function initMobileMenu() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+            
+            if (menuToggle) {
+                menuToggle.addEventListener('click', () => {
+                    navLinks.classList.toggle('active');
+                });
+            }
+        }
+
+        // Contact form handler
+        function initContactForm() {
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    alert('📩 Message sent! We\'ll get back to you soon.');
+                    contactForm.reset();
+                });
+            }
+        }
+
+        // Smooth scroll for nav links
+        function initSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const target = this.getAttribute('href');
+                    if (target === '#') return;
+                    if (target && target !== '#') {
+                        const element = document.querySelector(target);
+                        if (element) {
+                            e.preventDefault();
+                            element.scrollIntoView({ behavior: 'smooth' });
+                            // Close mobile menu if open
+                            const navLinks = document.querySelector('.nav-links');
+                            if (navLinks && navLinks.classList.contains('active')) {
+                                navLinks.classList.remove('active');
+                            }
+                        }
+                    }
+                });
+            });
+        }
+
+        // Initialize all
+        document.addEventListener('DOMContentLoaded', () => {
+            renderPlaces();
+            initChatbot();
+            initMobileMenu();
+            initContactForm();
+            initSmoothScroll();
+        });
+    </script>
+</body>
+</html>
